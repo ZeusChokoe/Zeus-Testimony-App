@@ -20,8 +20,8 @@
 
 @volume The Unnamed Source
 @subtitle Before the Fire of Helios
-@summary A cold cloud waits in the dark, an old star dies, and in the falling that follows, the Sky Father wakes.
-@seal Before the first word, the silence was already listening.
+@summary A cold cloud waits in the dark. An old star dies, a serpent is set free, and in the falling that follows, the Sky Father wakes.
+@seal The serpent was not the first thing set loose that day. The first was grief.
 @image vol_01.webp
 
 @chapter The Cloud That Waited
@@ -34,44 +34,51 @@ There was only the cloud. It hung between the stars of the young galaxy, so wide
 Nyx had lived there longer than she could remember. She was the Night, older than any name that would later be given to her, and she loved the cloud because nothing in it ever changed.
 She moved through it the way a woman walks through her own house in the dark, knowing every room without needing to see it.
 Here the gas was thin as breath. There it gathered thick, in long dark ribbons where the dust lay heaped like snow against a wall. Nyx knew every ribbon by heart.
-And yet, for some time now, she had felt a watching.
-It came from nowhere she could point to. It was not in the cloud and not beyond it. It was above everything, the way the sky is above a field, and it had no voice and no face.
+But she was not the only one who lived there.
+In the deepest fold of the cloud, where even she rarely went, something lay coiled upon itself, vast and motionless, its scales the colour of nothing at all.
+It had no name then. Much later, a people beside a great river would call it Apep, and they would paint it on the walls of their tombs so that their dead would know what to fear.
+It was the hunger to unmake. Wherever a thing held its shape, Apep wanted it scattered. Wherever there was order, it wanted noise.
+And it slept, because the cloud was still, and nothing still can be unmade.
+Nyx visited it sometimes. She would sit beside the great coils and listen to it breathe, and it would speak to her without waking.
+"One day the stillness will break," it murmured once, in the voice of grinding stone. "And you will set me free."
+"Never," Nyx said. "I keep you here."
+"You keep the cloud," Apep said. "I am only what sleeps in it. When the cloud is gone, what will you keep?"
+She did not answer. She did not like to think of the cloud being gone.
+Lately she had felt something else as well, a watching that came from nowhere she could point to. It was not in the cloud and not beyond it. It was above everything, the way the sky is above a field, and it had no voice and no face.
 The oldest ones had a word for it, spoken only in whispers. They called it the Source, and they said nothing more, because nothing more could be said.
-"You are looking at my cloud," Nyx said into the dark, in an age when the feeling had grown too strong to ignore.
-The Source did not answer. It never answered. But the dust stirred against her hand, very slightly, as if something deep inside it had turned over in its sleep.
-Nyx drew her darkness closer and told herself it was nothing.
-Still, she began to notice things she had never noticed before: small molecules forming on the faces of frozen grains, water and ammonia and long chains of carbon, built atom by atom in a cold no living thing could bear.
+Under that watching, small things had begun to happen: molecules forming on the faces of frozen grains, water and ammonia and long chains of carbon, built atom by atom in a cold no living thing could bear.
 > Science: Astronomers have identified more than two hundred kinds of molecules in space. In 2016 the Rosetta mission reported the amino acid glycine in dust from comet 67P, material left over from the age before the planets.
-"Who are you making these for?" she asked. "There is no one here to use them."
-Again the silence. But it was not an empty silence. It was the silence of a craftsman who has laid out his tools long before the work begins.
-Far off, at the edge of her sight, a great blue star burned too hot and too fast, a giant among the stars of that region. Nyx had watched it for millions of years and thought it beautiful.
+"Who are you making these for?" Nyx asked the silence above. "There is no one here to use them."
+The silence did not answer. But far off, at the edge of her sight, a great blue star was burning too hot and too fast, and Nyx, who had watched it for millions of years and thought it beautiful, did not yet understand that it was dying.
 > Science: The most massive stars burn their fuel so quickly that they live only a few million years, a moment compared with the billions of years of a star like the Sun.
-She did not yet understand that it was dying.
-And she did not yet understand that its death was the thing the Source had been waiting for.
 
-@chapter The Death of the Elder Star
+@chapter The Night the Serpent Woke
 @when -4.57e+09 | About 4.57 billion years ago
-@epigraph A star had to die so that ours could be born.
+@epigraph The serpent was held by stillness. Then the stillness broke.
 @image v01_c10.webp
 The blue giant did not die quietly.
 For a long age it had been shedding itself, throwing off great winds of its own outer fire, and those winds had already reached the edge of the cloud and salted it with metals Nyx had never tasted.
-Then the heart of the star gave way.
-It fell inward in less time than it takes a heart to beat, and the fall rebounded as a blast that lit the whole region brighter than a hundred million suns.
+Then the heart of the star gave way. It fell inward in less time than it takes a heart to beat, and the fall rebounded as a blast that lit the whole region brighter than a hundred million suns.
 Nyx saw it coming. She had time only to turn her face away.
-The wave struck the cloud like a hand striking the surface of a pool. Gas that had drifted untroubled since before her memory was shoved, crushed, and folded over upon itself.
-"No," Nyx said. She spread her darkness wide and tried to hold the cloud together, as she had held it through every storm before. "Stay as you are. Stay."
-But the wave had brought more than force. It carried the ashes of the dead star: a burning salt of aluminium that warmed whatever it touched, iron newly forged, and gold that had been made long before, when dead stars collided, and had drifted through the galaxy ever since.
+The wave struck the cloud like a hand striking the surface of a pool. Gas that had drifted untroubled since before her memory was shoved, crushed and folded over upon itself.
+It carried the ashes of the dead star: a burning salt of aluminium that warmed whatever it touched, iron newly forged, and gold made long before, when dead stars collided, and drifting through the galaxy ever since.
 > Science: Meteorites show that the early Solar System contained aluminium-26, a radioactive element that decays within a few million years. Many researchers link it to the winds or explosion of a nearby massive star.
 > Science: In 2017 the LIGO and Virgo observatories detected two neutron stars colliding (GW170817). Telescopes saw signs of freshly made heavy elements such as gold in the aftermath.
-All of it sank into the folds of the cloud, and the cloud grew heavy in places it had never been heavy before.
-In those places the gas began to pull upon itself. A little at first. Then more.
-Nyx felt the first knot tighten under her hands and knew, with a cold certainty, that she could not undo it.
-She tried anyway. She pulled at its edges, she breathed cold into its centre, she pleaded with it. The knot only drew tighter, as a fist does when someone tries to pry it open.
-Then there was another knot, and another, a thousand knots across the cloud, each one falling toward its own centre.
-"You did this," she said to the Source, and for the first time in her long life her voice shook. "You waited for that star to die."
+Where the ashes sank, the cloud grew heavy, and where it grew heavy, it began to fall inward upon itself. A thousand knots tightened across the dark, each one falling toward its own centre.
+Nyx spread her darkness wide and tried to hold them. She pulled at their edges, she breathed cold into their hearts, she pleaded with them. The knots only drew tighter, as a fist does when someone tries to pry it open.
+And in the deepest fold of the cloud, the stillness ended.
+She felt it before she saw it: a long, slow uncoiling, like a river beginning to move under ice. Then the great head lifted, and two eyes opened that had never been open before, and they were the colour of the space between stars.
+Apep looked at the burning sky, at the cloud collapsing into a thousand fires, and it laughed.
+"You see?" it said. "I told you."
+Nyx should have bound it again. She knew how. She had kept it asleep for longer than she could remember, and even now, with the cloud breaking around her, she could have wrapped it in enough cold and silence to hold it for another age.
+She looked up instead, toward the watching that had no face.
+"You did this," she said to the Source, and for the first time in her long life her voice shook. "You waited for that star to die. You broke my cloud for whatever you are building."
 The silence above did not deny it.
-Out in the dark, the last light of the blue giant faded into a glowing shell of wreckage that would drift for ten thousand years. No one would ever give that star a name. No one would ever know where it had stood.
-But everything that came after had been seeded by its death, and in one of the falling knots, something was beginning to turn.
+Nyx turned back to the serpent. Her face was very calm.
+"Go, then," she said. "Unmake what it makes."
+Apep did not need to be told twice. It poured out of the collapsing cloud like smoke out of a burning house and was gone into the outer dark, and the place where it had lain was suddenly, terribly empty.
+Nyx stood alone among the falling knots and told herself she had done nothing. She had only let something go.
+Out in the dark, the last light of the blue giant faded into a glowing shell of wreckage that would drift for ten thousand years. No one would ever give that star a name. But in one of the knots it had set falling, something was beginning to turn.
 
 @chapter The Waking of the Sky Father
 @when -4.568e+09 | 4.568 billion years ago
@@ -80,24 +87,26 @@ But everything that came after had been seeded by its death, and in one of the f
 The knot fell for a hundred thousand years, and as it fell it turned.
 It had been turning all along, too slowly to notice, carried by the long tides of the galaxy. But as the gas drew inward the turning quickened, the way a skater spins faster when she draws in her arms, until the whole knot was whirling.
 > Science: A collapsing cloud spins faster as it shrinks because of the conservation of angular momentum. The spin flattens it into a disk around the newborn star.
-And because it whirled, it could not fall straight. It flattened, spreading into a wide disk around a bright and swelling centre.
+Because it whirled, it could not fall straight. It flattened, spreading into a wide disk around a bright and swelling centre.
 It was in that disk, in the turning and the pressure and the rising heat, that he woke.
 He did not remember being born. There was no first moment, only a slow gathering of awareness, as if he had slept inside the cloud through all its ages and the falling had finally shaken him awake.
-He opened his eyes upon a storm of light and dust.
-The centre of the disk blazed with the heat of its own collapse. Around it the dust ran in great bright rivers, crowded near the middle and thinning outward into the dark. Far out, the light faded to the blue of ice.
+He opened his eyes upon a storm of light and dust. The centre of the disk blazed with the heat of its own collapse. Around it the dust ran in great bright rivers, crowded near the middle and thinning outward, until far out the light faded to the blue of ice.
 He felt the whole of it at once: every grain in the disk, every thread of gas, the pull of each upon the others. It was like waking in a vast house and knowing, before seeing a single room, the weight of every stone in its walls.
-Nyx found him there.
+And he felt something else. At the very edge of everything, a coldness moving where no cold should move, a ripple running backwards against the turning of the disk, the way a shark's fin cuts against the current.
+Nyx found him there, watching it.
 She came out of the outer dark wrapped in what remained of her cloud, and she looked at him for a long time before she spoke.
 "So you are what it was waiting for," she said. "I thought there would be more of you."
-He said nothing. He was watching the rivers of dust, the way they bunched and broke apart, the way the inner fire tore at them.
-"This was mine," Nyx said. "All of it. Quiet. Whole. Your coming has broken it into a thousand pieces, and the pieces are burning."
+He did not take his eyes from the edge of the disk.
+"Something is loose out there," he said.
+It was the first thing he ever said, and Nyx would remember it for four and a half billion years, because she lied to him in answer.
+"Only the wreck of the dead star," she said. "Ashes, settling. Nothing that can harm you."
 He turned his eyes to her then, and Nyx, who had never been afraid of anything, took a step back.
-They were not cruel eyes. They were the eyes of someone who had already seen what the pieces would become.
+They were not cruel eyes. They were the eyes of someone who sees a lie, sets it aside, and chooses to wait for the truth to arrive on its own.
+"This was mine," Nyx said, more quietly. "All of it. Quiet. Whole. Your coming has broken it into a thousand pieces, and the pieces are burning."
 "It is not broken," he said. "It is beginning."
-His voice was low and it did not echo, but the dust in the disk shivered as it passed, and far out in the cold the ice grains rang against each other like small bells.
-Nyx did not answer. She withdrew to the very edge of the disk, beyond where the last light reached, and from there she watched him.
+His voice was low and it did not echo, but the dust in the disk shivered as it passed, and far out in the cold the ice grains rang against each other like small bells. Nyx withdrew to the very edge of the disk, beyond where the last light reached, and from there she watched him.
 Much later, the peoples of a small blue world would give him many names. They would call him Dyeus, and Zeus, and Iuppiter, and in every one of those names a single meaning would survive: the father of the bright sky.
-In that first hour he had no name at all. He had only the disk, and the fire at its heart, and the work.
+In that first hour he had no name at all. He had only the disk, and the fire at its heart, and the work, and somewhere beyond the edge of the light, the thing that wanted all of it undone.
 
 @chapter The Kindling of Helios
 @when -4.567e+09 | 4.567 billion years ago
@@ -106,8 +115,7 @@ In that first hour he had no name at all. He had only the disk, and the fire at 
 The fire at the centre grew.
 It had been glowing since the first days of the falling, warmed only by the weight of gas pouring in upon it. Now it was a great red sphere, swollen and restless, throwing jets of matter from its poles like a child kicking in its sleep.
 Zeus watched it for a long age. He did not hurry it. Some fires must be fed, and some must be left alone to find their own heat.
-At last a figure stepped out of the glare.
-He was young and too bright to look upon, crowned with flame, and he was laughing as he came, because everything around him was new and burning and his.
+At last a figure stepped out of the glare. He was young and too bright to look upon, crowned with flame, and he was laughing as he came, because everything around him was new and burning and his.
 "Look at it," he said, turning in a circle. "Look how it shines. Did you see? Did you see it catch?"
 "I saw," Zeus said.
 "I am Helios." The young god said it as if testing the sound. Then he looked at Zeus properly for the first time, and something in his face changed, and he lowered his head a little. "You were here before me."
@@ -115,47 +123,77 @@ He was young and too bright to look upon, crowned with flame, and he was laughin
 Helios turned back to his fire. It was not yet the steady Sun that would one day warm a living world. It flared and dimmed, spat storms of light across the disk, and roared with a wind that tore at the nearest dust.
 But deep inside it the weight was still building, and tens of millions of years after that first glow, the hydrogen at its heart would begin to fuse into helium, and the Sun would settle into the long, even burning that has lasted ever since.
 > Science: A newborn star first shines from the heat of its own collapse, in a stormy phase astronomers call T Tauri. Steady hydrogen fusion in the Sun's core began a few tens of millions of years later.
-The first stones were already forming in its breath. Close to the fire, where the heat could melt rock, droplets of molten mineral cooled and hardened into tiny white grains, the first solid things in the whole system.
+Already the first stones were forming in its breath. Close to the fire, where the heat could melt rock, droplets of molten mineral cooled and hardened into tiny white grains, the first solid things in the whole system.
 > Science: Calcium-aluminium-rich inclusions found in meteorites are the oldest solids of the Solar System, dated to about 4.567 billion years ago. Their age is used as the Solar System's starting point.
-Zeus gathered a handful and held them up to the light.
+Zeus gathered a handful and held them up to the light. When he lowered them, there was someone standing beside him who had not been there before.
+The stranger was tall and narrow, with the long curved head of an ibis, and he held a reed pen in one hand and a scribe's palette in the other. He did not bow. He was looking at the grains.
+"Who sent you?" Helios demanded, flaring.
+"I was not sent," the stranger said. "I was needed. Something has begun here, and every beginning must have a witness, or it will be argued about forever." He inclined his long head toward Zeus. "I am Thoth."
+Zeus held out the white grains. "Then keep these."
 "What are they for?" Helios asked.
 "Remembering," Zeus said.
-He let them fall back into the rivers of the disk. Many would be swallowed by the fire. Some would be swept into worlds and melted and lost. But a few would survive inside stones that drifted untouched for four and a half billion years, until at last they fell burning onto a village in Mexico and into the hands of children, who never knew they were holding the oldest things they would ever touch.
+Thoth took them with great care and let them fall back into the rivers of the disk, marking on his palette exactly where each one went. Many would be swallowed by the fire. Some would be melted into worlds and lost. But a few would survive inside stones that drifted for four and a half billion years, until at last they fell burning onto a village in Mexico and into the hands of children who never knew they were holding the oldest things they would ever touch.
 > History: The Allende meteorite fell on 8 February 1969 near Pueblito de Allende in Chihuahua, Mexico. Its white grains became some of the most important samples for dating the birth of the Solar System. In 1956 Clair Patterson used the Canyon Diablo meteorite to measure the age of the Earth at about 4.55 billion years.
-Helios was quiet for a while, watching his light spread across the disk.
-It reached far. But it did not reach everywhere. Past a certain distance it thinned and the warmth went out of it, and beyond that line the water in the disk froze and lay in great drifts of ice on every grain of dust.
+Helios was quiet for a while, watching his light spread across the disk. It reached far. But past a certain distance it thinned and the warmth went out of it, and beyond that line the water in the disk froze and lay in great drifts of ice on every grain of dust.
 > Science: The frost line (or snow line) is the distance from a young star beyond which water freezes into ice. In the early Solar System it lay a few times farther from the Sun than the Earth, inside the region where Jupiter formed.
 Zeus was looking at that line.
-"There," he said.
-Helios followed his gaze into the cold and did not understand. Not yet.
+"There," he said, and Helios followed his gaze into the cold and did not understand, and Thoth wrote it down.
+
+@chapter The Star That Came Too Close
+@when -4.55e+09 | Within the first twenty million years
+@epigraph The serpent cannot strike with its own body. So it borrows a star.
+@image v01_c02.webp
+Helios had a thousand brothers and sisters. The blast of the elder star had set a thousand knots falling, and a thousand fires had caught in the dark around him, all born from the same cloud in the same age.
+> Science: Most stars form in clusters of hundreds to thousands. Several lines of evidence from meteorites suggest the Sun was born in such a cluster.
+They lived close together then, a crowded nursery of young stars lighting each other's skies, and Helios loved them all. He called to them across the dark, and some called back, and their light mingled in the remains of Nyx's cloud until the whole region glowed.
+He did not notice when one of them began to come closer.
+It was a smaller star than he was, red and quiet, with its own dim disk of dust. For a long time it drifted among the others like any of them. Then its path began to bend, slowly, deliberately, toward the young Sun.
+Zeus noticed. He had been watching the edge of the disk since the hour he woke.
+"Something is riding it," he said.
+Thoth, who was never far from him now, looked up from his palette and saw it too: a coil of darkness wrapped around the red star like a hand around a stone, pulling it off its road.
+Apep could not touch the disk with its own body. It had no body, not really, only hunger. But a star has weight, and weight is a weapon, and the serpent had found one.
+"It means to tear the disk apart," Thoth said. "If that star passes close enough, everything you have gathered will be thrown into the dark. There will be no worlds here. Only a lonely fire and a ring of scattered ice."
+Helios had understood at last. His fire flared white with fury. "Then stop it!"
+Zeus was still very young. The ice he had begun to gather beyond the frost line was not yet a world, only a swelling heart of rock and frost. He could not throw a star from its course. Not yet.
+But he could hold what was his.
+He went out to the edge of the disk and stood there, in the place where the light thinned to nothing, and set himself against the coming star the way a man sets his shoulder against a door in a gale.
+The red star came on. Its pull reached into the disk like fingers into cloth and began to drag.
+Ice and dust from the outermost edge tore loose and went spinning away into the dark. Long streamers of it were flung outward onto strange, tilted roads that would never come back to the plane of the disk. The whole edge began to fray.
+Zeus did not move. He did not speak. He held.
+And the star passed.
+It went by at a hundred times the distance from the Earth to the Sun, close enough to wound, not close enough to kill, and the serpent screamed in rage as its weapon carried it off into the cluster and away.
+Behind it, the disk was still whole. But its outer edge was torn, cut off sharp where the star's pull had reached, and the ice beyond that line had been scattered onto wild, tilted paths far out in the dark.
+It would stay that way. Four and a half billion years later, astronomers would map the outer edge of the solar system and find a cliff where the icy bodies suddenly stop, and beyond it, a few strange worlds on tilted, lonely roads, and they would wonder what had passed by long ago to leave such a scar.
+> Science: The Kuiper belt ends abruptly about 50 times the Earth's distance from the Sun, and some distant bodies such as Sedna follow strange, tilted orbits. A 2024 study suggested a passing star about 110 times the Earth's distance from the Sun could explain both. Other explanations are still being tested.
+Thoth wrote that down too. Then, after a moment, he added a second line beneath it, very small.
+It said: Someone let the serpent out.
 
 @chapter The Scattering of the Siblings
 @when -4.52e+09 | The first hundred million years
 @epigraph Our Sun was not born alone.
 @image v01_c08.webp
-Helios was not alone in the cloud.
-The blast of the elder star had set a thousand knots falling, and a thousand fires had caught in the dark around him. Some burned small and red. A few blazed blue and enormous. All of them had been born from the same cloud, in the same age, out of the same dust.
-> Science: Most stars form in clusters of hundreds to thousands. Several lines of evidence from meteorites suggest the Sun was born in such a cluster.
-They were his brothers and sisters, and for a time they lived close together, a crowded nursery of young stars lighting each other's skies.
-Helios loved them. He called to them across the dark, and some called back, and their light mingled in the remains of Nyx's cloud until the whole region glowed.
-Zeus said little about them. He watched how they moved.
-"They are drifting," he said one day.
-Helios laughed. "Everything drifts."
-But it was true. The great slow pull of the galaxy was drawing at the nursery, and the gas that had bound the young stars together was being blown away by their own winds. Without it, nothing held them.
-One by one, they began to leave.
-Helios did not understand at first. He kept calling, and their answers came back fainter and slower, from farther and farther away.
-"Bring them back," he said to Zeus at last. His fire was dim with grief, and the whole disk felt the cold of it. "You can move worlds. Bring them back."
+After the red star passed, Helios began to watch his brothers and sisters differently.
+"Which of them will be next?" he asked. "Which of them is carrying it now?"
+"None," Zeus said. "Not now."
+But the nursery was already changing. The gas that had bound the young stars together was being blown away by their own winds and by the light of the brightest among them, and without it, nothing held them close. One by one, they began to drift apart.
+Helios did not understand at first. He kept calling to them, and their answers came back fainter and slower, from farther and farther away.
+"Bring them back," he said to Zeus at last. His fire was dim with grief, and the whole disk felt the cold of it. "You can move worlds. You held back a star. Bring them back."
 Zeus looked at the young god for a long moment.
 "Their roads are their own," he said. "Yours is here."
 It was the hardest thing he said in that first age, and Helios did not forgive him for a long time.
+Nyx forgave him even less. She had been watching from the outer dark, and when she saw that the disk had survived the passing star, something in her went very cold and very still.
+Thoth found her there one day, at the frayed edge where the ice had been torn away.
+"You knew it was loose," he said. "You told him it was ashes."
+"I tell him nothing," Nyx said. "I owe him nothing. He came into my cloud and broke it and built a fire in the ruins, and you want me to help him guard it?"
+"I want to know what you have done," Thoth said.
+Nyx smiled at him then, a thin and terrible smile, and drew her darkness around her like a cloak.
+"Write that I was here first," she said. "Write that I loved it. That is all you will ever need to know about me."
 Over a hundred million years the siblings scattered across the sky. Each took its own road around the heart of the galaxy, and in time they were spread so far and mixed so thoroughly among strangers that no one could tell which stars had been born together.
 > Science: The Sun takes roughly 230 million years to circle the centre of the Milky Way. It has made about twenty circuits since its birth.
-Only their light kept the secret. Siblings share the same mixture of elements, as children share the features of a parent, and a patient eye can still find them.
-Billions of years later, astronomers on a small blue world would search for them by that light, and in one star about a hundred and ten light years away, in the constellation of Hercules, they would think they had recognised a sister of the Sun.
+Only their light kept the secret. Siblings share the same mixture of elements, as children share the features of a parent, and billions of years later, astronomers on a small blue world would study one star a hundred and ten light years away, in the constellation of Hercules, and think they had recognised a sister of the Sun.
 > Science: In 2014 astronomers proposed HD 162826 as a possible solar sibling, based on its chemistry and its path around the galaxy. Confirming true siblings remains difficult.
-Helios never stopped looking for them. On a dark night, nearly every star you can see is a stranger to him, and somewhere among them is family he has not seen in four and a half billion years.
-When the last of the nursery had gone, the disk was quiet again, and the young Sun burned alone at its centre.
-Out beyond the line of frost, Zeus had already begun to gather the ice.
+When the last of the nursery had gone, the young Sun burned alone at the centre of the disk.
+Out beyond the line of frost, Zeus was gathering the ice into a heart of stone, and as it grew, he felt for the first time that he was not the only one waking in the cold.
 
 @volume The Disk of Becoming
 @subtitle The Veil, the Frost and the Pebbles

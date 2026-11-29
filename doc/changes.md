@@ -1,5 +1,9 @@
 # Changes
 
+## 2.16.0
+- Story bible added (doc/story-bible.md): full cast, ten planned twists, and the plan for all 13 volumes.
+- Volume I rewritten again with a larger cast and the first twists: Apep the serpent, freed by Nyx; Thoth the witness; and The Star That Came Too Close (a passing star tears the edge of the disk). Six chapters.
+
 ## 2.15.0
 - Volume I rewritten as a novel: The Cloud That Waited, The Death of the Elder Star, The Waking of the Sky Father, The Kindling of Helios, The Scattering of the Siblings. Told in scenes with Nyx, Zeus and Helios; Zeus speaks rarely.
 - Science and history notes no longer interrupt the story. Each chapter ends with a closed "The record behind this chapter" section.
