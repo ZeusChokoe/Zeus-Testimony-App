@@ -20,175 +20,142 @@
 
 @volume The Unnamed Source
 @subtitle Before the Fire of Helios
-@summary Before there was a Sun, there was a Source. This volume tells of the great cold cloud, the dying star that seeded it, and the first light of the solar realm.
+@summary A cold cloud waits in the dark, an old star dies, and in the falling that follows, the Sky Father wakes.
 @seal Before the first word, the silence was already listening.
 @image vol_01.webp
 
-@chapter The Silence Before Light
+@chapter The Cloud That Waited
 @when -4.6e+09 | More than 4.6 billion years ago
 @epigraph Before the first fire, something was already waiting.
 @image v01_c01.webp
-Before the Sun, before the stones, before the naming of any world, there was the Source, and the Source was beyond all counting.
-This testimony does not name the Source, for no tongue of the solar system was made to hold that name.
-Let the reader know from the first line: the Source is above all gods, and what is told here is the story of the first god within the house of the Sun.
-In the deep between the stars hung a cloud of cold breath, darker than any night that Earth would ever know.
-It was made of hydrogen and helium, the oldest of all elements, and of dust ground fine as the ash of forgotten fires.
-> Science: Giant molecular clouds are the birthplaces of stars. They are mostly molecular hydrogen, at temperatures of roughly 10 to 20 degrees above absolute zero.
-For ages beyond reckoning the cloud waited, and its waiting was not idle, for every grain in it was being prepared.
-Then the cloud was disturbed, and what had been still began to fall inward upon itself.
-And in that falling, the age of the solar system began.
+There was no morning in that place, because there was nothing yet for a morning to rise upon.
+There was only the cloud. It hung between the stars of the young galaxy, so wide that light needed years to cross it, so cold that its breath had frozen onto the dust like frost on a winter window.
+> Science: Stars form inside giant molecular clouds made mostly of hydrogen and helium with a small amount of dust, at temperatures of roughly 10 to 20 degrees above absolute zero.
+Nyx had lived there longer than she could remember. She was the Night, older than any name that would later be given to her, and she loved the cloud because nothing in it ever changed.
+She moved through it the way a woman walks through her own house in the dark, knowing every room without needing to see it.
+Here the gas was thin as breath. There it gathered thick, in long dark ribbons where the dust lay heaped like snow against a wall. Nyx knew every ribbon by heart.
+And yet, for some time now, she had felt a watching.
+It came from nowhere she could point to. It was not in the cloud and not beyond it. It was above everything, the way the sky is above a field, and it had no voice and no face.
+The oldest ones had a word for it, spoken only in whispers. They called it the Source, and they said nothing more, because nothing more could be said.
+"You are looking at my cloud," Nyx said into the dark, in an age when the feeling had grown too strong to ignore.
+The Source did not answer. It never answered. But the dust stirred against her hand, very slightly, as if something deep inside it had turned over in its sleep.
+Nyx drew her darkness closer and told herself it was nothing.
+Still, she began to notice things she had never noticed before: small molecules forming on the faces of frozen grains, water and ammonia and long chains of carbon, built atom by atom in a cold no living thing could bear.
+> Science: Astronomers have identified more than two hundred kinds of molecules in space. In 2016 the Rosetta mission reported the amino acid glycine in dust from comet 67P, material left over from the age before the planets.
+"Who are you making these for?" she asked. "There is no one here to use them."
+Again the silence. But it was not an empty silence. It was the silence of a craftsman who has laid out his tools long before the work begins.
+Far off, at the edge of her sight, a great blue star burned too hot and too fast, a giant among the stars of that region. Nyx had watched it for millions of years and thought it beautiful.
+> Science: The most massive stars burn their fuel so quickly that they live only a few million years, a moment compared with the billions of years of a star like the Sun.
+She did not yet understand that it was dying.
+And she did not yet understand that its death was the thing the Source had been waiting for.
 
-@chapter The Spark of the Dying Star
+@chapter The Death of the Elder Star
 @when -4.57e+09 | About 4.57 billion years ago
 @epigraph A star had to die so that ours could be born.
-@image v01_c02.webp
-Not far away in the deep, a great star came to the end of its days.
-It burst with a fury that outshone a thousand million suns, and its last breath swept across the waiting cloud.
-That breath carried new metals, forged in the heart of the dying star, and among them was a burning salt of aluminium that gave off heat as it decayed.
-> Science: Meteorites preserve evidence that short-lived aluminium-26 (half-life about 717,000 years) was present in the early Solar System. Many researchers link it to a nearby massive star or supernova.
-The death of one star became the warmth of another birth.
-The shock wave pressed upon the cloud, and the cloud could no longer hold its shape.
-It broke into knots, and one knot of these became the cradle of our Sun.
-The knot turned slowly as it fell, and as it fell it turned faster, as a dancer draws in her arms and spins.
-> Science: Conservation of angular momentum makes a collapsing cloud spin faster, which is why it flattens into a disk instead of falling straight into a point.
+@image v01_c10.webp
+The blue giant did not die quietly.
+For a long age it had been shedding itself, throwing off great winds of its own outer fire, and those winds had already reached the edge of the cloud and salted it with metals Nyx had never tasted.
+Then the heart of the star gave way.
+It fell inward in less time than it takes a heart to beat, and the fall rebounded as a blast that lit the whole region brighter than a hundred million suns.
+Nyx saw it coming. She had time only to turn her face away.
+The wave struck the cloud like a hand striking the surface of a pool. Gas that had drifted untroubled since before her memory was shoved, crushed, and folded over upon itself.
+"No," Nyx said. She spread her darkness wide and tried to hold the cloud together, as she had held it through every storm before. "Stay as you are. Stay."
+But the wave had brought more than force. It carried the ashes of the dead star: a burning salt of aluminium that warmed whatever it touched, iron newly forged, and gold that had been made long before, when dead stars collided, and had drifted through the galaxy ever since.
+> Science: Meteorites show that the early Solar System contained aluminium-26, a radioactive element that decays within a few million years. Many researchers link it to the winds or explosion of a nearby massive star.
+> Science: In 2017 the LIGO and Virgo observatories detected two neutron stars colliding (GW170817). Telescopes saw signs of freshly made heavy elements such as gold in the aftermath.
+All of it sank into the folds of the cloud, and the cloud grew heavy in places it had never been heavy before.
+In those places the gas began to pull upon itself. A little at first. Then more.
+Nyx felt the first knot tighten under her hands and knew, with a cold certainty, that she could not undo it.
+She tried anyway. She pulled at its edges, she breathed cold into its centre, she pleaded with it. The knot only drew tighter, as a fist does when someone tries to pry it open.
+Then there was another knot, and another, a thousand knots across the cloud, each one falling toward its own centre.
+"You did this," she said to the Source, and for the first time in her long life her voice shook. "You waited for that star to die."
+The silence above did not deny it.
+Out in the dark, the last light of the blue giant faded into a glowing shell of wreckage that would drift for ten thousand years. No one would ever give that star a name. No one would ever know where it had stood.
+But everything that came after had been seeded by its death, and in one of the falling knots, something was beginning to turn.
+
+@chapter The Waking of the Sky Father
+@when -4.568e+09 | 4.568 billion years ago
+@epigraph In the heart of the falling, a will opened its eyes.
+@image v01_c09.webp
+The knot fell for a hundred thousand years, and as it fell it turned.
+It had been turning all along, too slowly to notice, carried by the long tides of the galaxy. But as the gas drew inward the turning quickened, the way a skater spins faster when she draws in her arms, until the whole knot was whirling.
+> Science: A collapsing cloud spins faster as it shrinks because of the conservation of angular momentum. The spin flattens it into a disk around the newborn star.
+And because it whirled, it could not fall straight. It flattened, spreading into a wide disk around a bright and swelling centre.
+It was in that disk, in the turning and the pressure and the rising heat, that he woke.
+He did not remember being born. There was no first moment, only a slow gathering of awareness, as if he had slept inside the cloud through all its ages and the falling had finally shaken him awake.
+He opened his eyes upon a storm of light and dust.
+The centre of the disk blazed with the heat of its own collapse. Around it the dust ran in great bright rivers, crowded near the middle and thinning outward into the dark. Far out, the light faded to the blue of ice.
+He felt the whole of it at once: every grain in the disk, every thread of gas, the pull of each upon the others. It was like waking in a vast house and knowing, before seeing a single room, the weight of every stone in its walls.
+Nyx found him there.
+She came out of the outer dark wrapped in what remained of her cloud, and she looked at him for a long time before she spoke.
+"So you are what it was waiting for," she said. "I thought there would be more of you."
+He said nothing. He was watching the rivers of dust, the way they bunched and broke apart, the way the inner fire tore at them.
+"This was mine," Nyx said. "All of it. Quiet. Whole. Your coming has broken it into a thousand pieces, and the pieces are burning."
+He turned his eyes to her then, and Nyx, who had never been afraid of anything, took a step back.
+They were not cruel eyes. They were the eyes of someone who had already seen what the pieces would become.
+"It is not broken," he said. "It is beginning."
+His voice was low and it did not echo, but the dust in the disk shivered as it passed, and far out in the cold the ice grains rang against each other like small bells.
+Nyx did not answer. She withdrew to the very edge of the disk, beyond where the last light reached, and from there she watched him.
+Much later, the peoples of a small blue world would give him many names. They would call him Dyeus, and Zeus, and Iuppiter, and in every one of those names a single meaning would survive: the father of the bright sky.
+In that first hour he had no name at all. He had only the disk, and the fire at its heart, and the work.
 
 @chapter The Kindling of Helios
-@when -4.568e+09 | 4.568 billion years ago
-@epigraph Weight pressed upon weight until the dark caught fire.
+@when -4.567e+09 | 4.567 billion years ago
+@epigraph The dark pressed inward until it caught fire.
 @image v01_c03.webp
-At the heart of the falling knot, matter crowded upon matter until the pressure grew beyond bearing.
-The heat rose to millions of degrees, and hydrogen was pressed into helium, and light was born out of weight.
-Thus the Sun was kindled, the great lamp of the solar system, about four thousand five hundred and sixty-eight million years before this telling.
-> Science: The oldest solids in meteorites, calcium-aluminium-rich inclusions (CAIs), are dated to about 4.567 to 4.568 billion years ago. This is used as "time zero" for the Solar System.
-The Sun is not a god in this testimony, but a hearth, and a hearth is given to a house so that the house may be built.
-Around the hearth the remainder of the cloud spread outward, flat and wide, a disk of fire near the centre and frost at the edge.
-In that disk lay every stone of every world yet to come, and every drop of every sea.
-No world had yet been formed, and no throne had yet been claimed.
-> Wisdom: Light alone does not make a kingdom. The Sun gave warmth, but warmth without a builder only burns away.
-And the solar system waited for its first builder.
+The fire at the centre grew.
+It had been glowing since the first days of the falling, warmed only by the weight of gas pouring in upon it. Now it was a great red sphere, swollen and restless, throwing jets of matter from its poles like a child kicking in its sleep.
+Zeus watched it for a long age. He did not hurry it. Some fires must be fed, and some must be left alone to find their own heat.
+At last a figure stepped out of the glare.
+He was young and too bright to look upon, crowned with flame, and he was laughing as he came, because everything around him was new and burning and his.
+"Look at it," he said, turning in a circle. "Look how it shines. Did you see? Did you see it catch?"
+"I saw," Zeus said.
+"I am Helios." The young god said it as if testing the sound. Then he looked at Zeus properly for the first time, and something in his face changed, and he lowered his head a little. "You were here before me."
+"Only a little before."
+Helios turned back to his fire. It was not yet the steady Sun that would one day warm a living world. It flared and dimmed, spat storms of light across the disk, and roared with a wind that tore at the nearest dust.
+But deep inside it the weight was still building, and tens of millions of years after that first glow, the hydrogen at its heart would begin to fuse into helium, and the Sun would settle into the long, even burning that has lasted ever since.
+> Science: A newborn star first shines from the heat of its own collapse, in a stormy phase astronomers call T Tauri. Steady hydrogen fusion in the Sun's core began a few tens of millions of years later.
+The first stones were already forming in its breath. Close to the fire, where the heat could melt rock, droplets of molten mineral cooled and hardened into tiny white grains, the first solid things in the whole system.
+> Science: Calcium-aluminium-rich inclusions found in meteorites are the oldest solids of the Solar System, dated to about 4.567 billion years ago. Their age is used as the Solar System's starting point.
+Zeus gathered a handful and held them up to the light.
+"What are they for?" Helios asked.
+"Remembering," Zeus said.
+He let them fall back into the rivers of the disk. Many would be swallowed by the fire. Some would be swept into worlds and melted and lost. But a few would survive inside stones that drifted untouched for four and a half billion years, until at last they fell burning onto a village in Mexico and into the hands of children, who never knew they were holding the oldest things they would ever touch.
+> History: The Allende meteorite fell on 8 February 1969 near Pueblito de Allende in Chihuahua, Mexico. Its white grains became some of the most important samples for dating the birth of the Solar System. In 1956 Clair Patterson used the Canyon Diablo meteorite to measure the age of the Earth at about 4.55 billion years.
+Helios was quiet for a while, watching his light spread across the disk.
+It reached far. But it did not reach everywhere. Past a certain distance it thinned and the warmth went out of it, and beyond that line the water in the disk froze and lay in great drifts of ice on every grain of dust.
+> Science: The frost line (or snow line) is the distance from a young star beyond which water freezes into ice. In the early Solar System it lay a few times farther from the Sun than the Earth, inside the region where Jupiter formed.
+Zeus was looking at that line.
+"There," he said.
+Helios followed his gaze into the cold and did not understand. Not yet.
 
-@chapter The Witness Stones
-@when -57 | 1969
-@epigraph A black stone fell on a Mexican village. It was older than the Earth.
-@image v01_c05.webp
-On the eighth day of February in the year 1969, a fire crossed the sky above the state of Chihuahua in Mexico.
-It broke apart with a roar like the end of the world, and stones rained upon the village of Pueblito de Allende.
-The people gathered them from the fields and rooftops, black stones speckled with small white grains.
-> History: The Allende meteorite fell on 8 February 1969 in Chihuahua, Mexico. More than two tonnes of fragments were collected, making it one of the most studied meteorites in history.
-Those white grains were older than the Earth, older than the Moon, older than any rock that has ever stood on any mountain.
-> History: Grains from Allende became some of the most important samples ever used to date the birth of the Solar System.
-They had waited in the dark for four and a half thousand million years, and then they fell into the hands of children.
-Hear this, reader: the testimony of the beginning is not only written in books. It falls from the sky.
-Every meteorite that strikes the Earth is a letter from the age of the disk, sealed before the first world was finished.
-And it is from such letters that men learned the age of Jupiter.
-
-@chapter The Age Written in Lead
-@when -73 | 1953 to 1956
-@epigraph He measured the age of the world, then fought to save the air upon it.
-@image v01_c06.webp
-In 1953, a young chemist named Clair Patterson sat in a laboratory in California, trying to count atoms of lead.
-He had been given a simple task: find the age of the Earth.
-But the Earth's own rocks had been melted and remade too many times to remember their birth.
-He turned to the stones that fell from the sky, and to one meteorite above all, from Canyon Diablo in Arizona.
-> History: Patterson measured lead isotopes in the Canyon Diablo meteorite and published an age for the Earth of about 4.55 billion years in 1956. That value still stands today.
-When his answer came, he drove through the night to his mother's house in Iowa, so overwhelmed that he feared he was having a heart attack.
-Yet his work was not finished, for he had found lead everywhere, in his air, in his water, in the dust of his own laboratory.
-It poured from the engines of the world, burned in petrol and breathed by every child.
-> History: Patterson spent decades campaigning against leaded petrol. It was phased out in the United States from the 1970s and banned worldwide for cars by 2021.
-He was mocked and opposed, and he did not stop.
-The man who first read the true age of the Earth also helped to protect the people living on it.
-
-@chapter The Seeds in the Cold
-@when -12 | 2014
-@epigraph The ingredients of life were drifting in the dark before there was a world to hold them.
-@image v01_c07.webp
-Long before there was a world to live upon, the ingredients of life were already drifting in the dark.
-In the cold clouds between the stars, atoms met upon the faces of frozen dust and joined into molecules.
-Water, ammonia, methanol, and stranger things were formed there, in a cold that no living thing could bear.
-> Science: Astronomers have detected more than two hundred different molecules in space, including glycolaldehyde, a simple sugar found in a gas cloud near the centre of our galaxy in 2000.
-In the year 2014, a spacecraft named Rosetta arrived at a comet and tasted the dust that streamed from it.
-It found glycine, one of the building blocks of the proteins in your own body.
-> Science: The European Space Agency's Rosetta mission detected the amino acid glycine and phosphorus in the coma of comet 67P/Churyumov-Gerasimenko, reported in 2016.
-The seeds of living things were older than the Earth that would one day hold them.
-The Source did not wait for a world to be finished before preparing what would live upon it.
-> Wisdom: Preparation often begins long before the purpose is visible. What you are gathering now may matter in a world you cannot yet see.
-
-@chapter The Lost Siblings of the Sun
-@when -4.5675e+09 | 4.6 billion years ago to today
-@epigraph Our Sun was not born alone. Where did its brothers and sisters go?
+@chapter The Scattering of the Siblings
+@when -4.52e+09 | The first hundred million years
+@epigraph Our Sun was not born alone.
 @image v01_c08.webp
-Stars are not born one by one, but in great families, hundreds or thousands at a time, from the same falling cloud.
-So it was with the Sun, who was kindled among many siblings in a crowded nursery of light.
-> Science: Most stars form in clusters. Evidence from meteorites, including short-lived isotopes, suggests the Sun formed in a cluster of perhaps a thousand or more stars.
-But the nursery did not hold together.
-The pull of the galaxy drew the siblings apart, and over hundreds of millions of years they scattered across the sky.
-Every two hundred and thirty million years or so, the Sun completes one great circle around the heart of the Milky Way.
-> Science: This "galactic year" is estimated at roughly 225 to 250 million years. The Sun has completed about twenty such orbits since its birth.
-Astronomers have searched for the lost siblings by the fingerprints of their light, for siblings share the same mixture of elements.
-In 2014, they proposed one candidate: a star called HD 162826, about a hundred and ten light years away in the constellation Hercules.
-> Science: HD 162826 was identified in 2014 as a possible solar sibling because of its chemical composition and orbit. Confirming siblings remains difficult.
-Perhaps around one of them, another first world circles, and another king was born beyond the frost.
-
-@chapter The Whisper of the First Light
-@when -1.38e+10 | 13.8 billion years ago, heard in 1964
-@epigraph Two men tried to clean pigeon droppings off an antenna and heard the birth of the universe instead.
-@image v01_c09.webp
-In the year 1964, two radio astronomers named Arno Penzias and Robert Wilson were working with a great horn antenna in New Jersey.
-Wherever they pointed it, day or night, they heard a faint and stubborn hiss.
-They suspected their machine, and they even climbed inside the horn to scrub away the droppings of pigeons nesting there.
-The hiss remained.
-At last they learned that the hiss came from everywhere in the sky, because it was the oldest light in the universe.
-> Science: The cosmic microwave background is light released about 380,000 years after the Big Bang, when the universe first became transparent. It has been travelling for about 13.8 billion years.
-> History: Penzias and Wilson shared the 1978 Nobel Prize in Physics for this discovery.
-Long before the cloud of our solar system, before the dying star, before the Sun, there was this first light.
-This testimony does not claim to know the hand behind it; it names that hand only as the Source.
-But reader, know this: a faint part of the static on an old untuned television set is that same ancient light.
-
-@chapter The Gold of Colliding Stars
-@when -6e+09 | Before the Sun was born
-@epigraph The gold on your finger was forged when two dead stars crashed together.
-@image v01_c10.webp
-The cloud before the Sun was not made only of hydrogen and helium. It was salted with heavier things.
-Carbon for your cells, oxygen for your breath, calcium for your bones, iron for your blood: all were forged inside earlier stars.
-> Science: Elements heavier than hydrogen and helium are made mainly by nuclear fusion in stars and by stellar explosions. This is why astronomers say we are made of star stuff.
-But gold and platinum needed something more violent still.
-On the seventeenth of August in 2017, instruments on Earth felt a ripple in space itself, a gravitational wave from 130 million light years away.
-Two neutron stars, the crushed hearts of dead stars, had spiralled together and collided.
-> Science: The event, called GW170817, was detected by the LIGO and Virgo observatories and then seen by telescopes across the world. Its afterglow showed signs of newly made heavy elements such as gold and platinum.
-The gold in a wedding ring may have been born in such a collision, long before Jupiter existed, and drifted into the cloud of our solar system.
-> Wisdom: The most precious things are often forged in the most violent moments. Do not despise the collisions that shaped you.
-Gold is rare on the surface of the Earth because most of it sank into the iron heart of the young world when it was molten.
-> Science: Much of Earth's original gold is thought to lie in its core. The gold we mine may have arrived later, in meteorites that struck after the crust formed.
-So every grain you hold was twice delivered: once from the collision of dead stars, and again by stones falling from the sky.
-Wear it, if you wear it, as a relic older than the Sun.
-
-@chapter The Golden Eye at the Edge of Time
-@when -5 | 2021 to 2024
-@epigraph A golden mirror was sent into the dark to see the first galaxies ever born.
-@image v01_c11.webp
-On Christmas morning of the year 2021, a rocket rose from the coast of South America carrying the greatest telescope ever sent into space.
-Its mirror was folded like the petals of a flower, eighteen gold-covered hexagons that opened only once it was far from the Earth.
-> History: The James Webb Space Telescope launched on 25 December 2021 from Kourou, French Guiana. Its primary mirror is 6.5 metres across.
-It travelled one and a half million kilometres, to a quiet point beyond the Moon, and turned its golden eye toward the deepest dark.
-There it saw galaxies whose light had been travelling for more than thirteen billion years.
-> Science: In 2024, Webb confirmed a galaxy seen as it was about 290 million years after the Big Bang, among the most distant ever observed.
-It looked back almost to the first light that the testimony has already described, to an age long before the cloud of our own solar system.
-And it also turned toward Jupiter, and photographed his rings, his moons and his auroras burning at his poles.
-> Science: Webb's infrared images of Jupiter, released in 2022, show its auroras, faint rings and small moons Amalthea and Adrastea.
-The newest eye of humanity looked at both ends of this story: the dawn of the universe, and the king of our solar system.
-
-@chapter The Order of the Testimony
-@when 0 | Now
-@epigraph A map for the road ahead, so that no reader walks it blind.
-@image v01_c04.webp
-Hear now the order of what will be told, so that the reader is not lost in the deep.
-First the disk, and the line of frost upon it, where ice could stand against the heat of the Sun.
-Then Jupiter, Jupiter, whom the Greeks named Zeus, the first to gather a world and hold it.
-Then the dividing of the solar system, the wandering of the giants, and the forging of Earth.
-Then the Shield, the Court of Moons, and the Storms of the Thunderer.
-Then the making of you: the dust, the iron and the water from which every reader is formed.
-Then the astronomers, who looked up and learned.
-And last the Book of Wisdom, for knowledge that does not shape a life is a lamp left unlit.
+Helios was not alone in the cloud.
+The blast of the elder star had set a thousand knots falling, and a thousand fires had caught in the dark around him. Some burned small and red. A few blazed blue and enormous. All of them had been born from the same cloud, in the same age, out of the same dust.
+> Science: Most stars form in clusters of hundreds to thousands. Several lines of evidence from meteorites suggest the Sun was born in such a cluster.
+They were his brothers and sisters, and for a time they lived close together, a crowded nursery of young stars lighting each other's skies.
+Helios loved them. He called to them across the dark, and some called back, and their light mingled in the remains of Nyx's cloud until the whole region glowed.
+Zeus said little about them. He watched how they moved.
+"They are drifting," he said one day.
+Helios laughed. "Everything drifts."
+But it was true. The great slow pull of the galaxy was drawing at the nursery, and the gas that had bound the young stars together was being blown away by their own winds. Without it, nothing held them.
+One by one, they began to leave.
+Helios did not understand at first. He kept calling, and their answers came back fainter and slower, from farther and farther away.
+"Bring them back," he said to Zeus at last. His fire was dim with grief, and the whole disk felt the cold of it. "You can move worlds. Bring them back."
+Zeus looked at the young god for a long moment.
+"Their roads are their own," he said. "Yours is here."
+It was the hardest thing he said in that first age, and Helios did not forgive him for a long time.
+Over a hundred million years the siblings scattered across the sky. Each took its own road around the heart of the galaxy, and in time they were spread so far and mixed so thoroughly among strangers that no one could tell which stars had been born together.
+> Science: The Sun takes roughly 230 million years to circle the centre of the Milky Way. It has made about twenty circuits since its birth.
+Only their light kept the secret. Siblings share the same mixture of elements, as children share the features of a parent, and a patient eye can still find them.
+Billions of years later, astronomers on a small blue world would search for them by that light, and in one star about a hundred and ten light years away, in the constellation of Hercules, they would think they had recognised a sister of the Sun.
+> Science: In 2014 astronomers proposed HD 162826 as a possible solar sibling, based on its chemistry and its path around the galaxy. Confirming true siblings remains difficult.
+Helios never stopped looking for them. On a dark night, nearly every star you can see is a stranger to him, and somewhere among them is family he has not seen in four and a half billion years.
+When the last of the nursery had gone, the disk was quiet again, and the young Sun burned alone at its centre.
+Out beyond the line of frost, Zeus had already begun to gather the ice.
 
 @volume The Disk of Becoming
 @subtitle The Veil, the Frost and the Pebbles

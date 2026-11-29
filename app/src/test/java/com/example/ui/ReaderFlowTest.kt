@@ -67,6 +67,8 @@ class ReaderFlowTest {
         rule.onNode(hasScrollAction()).performScrollToNode(hasText("Next:", substring = true))
         rule.onNodeWithText("Next: The Great Inhalation").performClick()
         waitForText("Vol. III · Ch. 3")
+        rule.onNode(hasScrollAction()).performScrollToNode(hasText("The record behind this chapter", substring = true))
+        rule.onNodeWithText("The record behind this chapter", substring = true).performClick()
         rule.onNode(hasScrollAction()).performScrollToNode(hasText("SCIENCE"))
         shot("4_next_chapter_commentary")
 
