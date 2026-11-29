@@ -28,6 +28,7 @@ import androidx.compose.material.icons.filled.TextDecrease
 import androidx.compose.material.icons.filled.TextIncrease
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -173,6 +174,7 @@ fun ChapterScreen(
                     onClick = { selected = verse },
                 )
             }
+            item { ChapterRecord(chapter.verses, noteStyle) }
             item {
                 ChapterNav(
                     previous = testimony.previous(position),
@@ -271,12 +273,41 @@ private fun VerseBlock(
             }
             Text(verse.text, style = verseStyle, color = MaterialTheme.colorScheme.onBackground)
         }
-        verse.notes.forEach { NoteBlock(it, noteStyle) }
+    }
+}
+
+/**
+ * The evidence behind a chapter, kept out of the story itself. Closed by default so the narrative
+ * reads uninterrupted; readers who want the science and history can open it.
+ */
+@Composable
+private fun ChapterRecord(verses: List<Verse>, noteStyle: TextStyle) {
+    val notes = verses.flatMap { v -> v.notes.map { v.number to it } }
+    if (notes.isEmpty()) return
+    var open by rememberSaveable { mutableStateOf(false) }
+    Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 16.dp)) {
+        HorizontalDivider(color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.12f))
+        TextButton(onClick = { open = !open }, modifier = Modifier.fillMaxWidth()) {
+            Text(
+                if (open) "Hide the record behind this chapter" else "The record behind this chapter (${notes.size})",
+                style = MaterialTheme.typography.labelLarge,
+                color = MaterialTheme.colorScheme.primary,
+            )
+        }
+        if (open) {
+            Text(
+                "The story above is told as a testament of faith. These notes give the science and history it rests on.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.6f),
+                modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+            )
+            notes.forEach { (number, note) -> NoteBlock(note, noteStyle, number) }
+        }
     }
 }
 
 @Composable
-private fun NoteBlock(note: Note, style: TextStyle) {
+private fun NoteBlock(note: Note, style: TextStyle, verseNumber: Int) {
     val accent = when (note.kind) {
         NoteKind.SCIENCE -> Color(0xFF3D7BD9)
         NoteKind.WISDOM -> Color(0xFFC9A227)
@@ -286,7 +317,7 @@ private fun NoteBlock(note: Note, style: TextStyle) {
     }
     Row(
         Modifier
-            .padding(start = 36.dp, end = 8.dp, top = 8.dp, bottom = 8.dp)
+            .padding(horizontal = 8.dp, vertical = 6.dp)
             .fillMaxWidth()
             .clip(RoundedCornerShape(8.dp))
             .background(MaterialTheme.colorScheme.surface)
@@ -294,7 +325,14 @@ private fun NoteBlock(note: Note, style: TextStyle) {
     ) {
         Box(Modifier.width(4.dp).fillMaxHeight().background(accent))
         Column(Modifier.padding(12.dp)) {
-            Text(note.kind.label.uppercase(), style = MaterialTheme.typography.labelSmall, color = accent)
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(note.kind.label.uppercase(), style = MaterialTheme.typography.labelSmall, color = accent)
+                Text(
+                    "  ·  verse $verseNumber",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.5f),
+                )
+            }
             Spacer(Modifier.height(4.dp))
             Text(note.text, style = style, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.9f))
         }

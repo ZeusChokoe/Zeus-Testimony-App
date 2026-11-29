@@ -16,8 +16,8 @@ android {
     applicationId = "com.zeusfactor.zeustestimony"
     minSdk = 24
     targetSdk = 36
-    versionCode = 16
-    versionName = "2.14.0"
+    versionCode = 18
+    versionName = "2.16.0"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }

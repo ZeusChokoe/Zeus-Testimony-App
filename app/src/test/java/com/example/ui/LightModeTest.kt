@@ -37,6 +37,8 @@ class LightModeTest {
         rule.onNode(hasScrollAction()).performScrollToNode(hasText("The Line of Frost"))
         rule.onNodeWithText("The Line of Frost").performClick()
         wait("Vol. II")
+        rule.onNode(hasScrollAction()).performScrollToNode(hasText("The record behind this chapter", substring = true))
+        rule.onNodeWithText("The record behind this chapter", substring = true).performClick()
         rule.onNode(hasScrollAction()).performScrollToNode(hasText("SCIENCE"))
         rule.onRoot().captureRoboImage("build/screens/light_chapter.png")
     }
