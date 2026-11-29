@@ -32,14 +32,24 @@ The book is a novel told across 13 volumes. Every major event really happened, o
 | Hermes | Messenger, his world stripped to its iron heart | Mercury |
 | Io, Europa, Ganymede, Callisto | Zeus's court of moons | The Galilean moons |
 | Ma'at, Nut, Geb, Amun | The gods of Egypt | Order, the sky, the earth, the hidden king |
+| The Giants | Proud first worlds near the fire, swollen too fast and turned by Apep against the Sun's house | The first generation of close-in super-Earths (a hypothesis) |
+| The Titans | The elder powers of the outer disk, led at first by Kronos | The giant planets and the outer disk |
+| Typhon | The greatest monster Apep ever raised, the father of storms | Imprisoned as the Great Red Spot |
+| The Cyclopes | Smiths who forge the thunderbolt in the deep | Jupiter's metallic hydrogen core and its magnetic field |
+| The Hundred-Handed | Two great hosts who guard Zeus's road, one ahead and one behind | The Trojan asteroids (visited by the Lucy mission) |
+| Prometheus | The Titan who steals fire for humans and answers for it | The human story, Volume XI |
+| Atlas | The Titan who holds up the sky at the world's western edge | The Atlas mountains, star maps, Volume XI |
 
 ## The twists, in order
 
 1. **Nyx frees Apep (Volume I).** The serpent was held asleep by the cloud's stillness. When the dying star breaks that stillness, Nyx in her grief lets him go instead of binding him again.
 2. **The torn edge (Volume I).** Apep rides a passing sister star close to the young Sun to tear the disk apart. Zeus stops it, but the outer edge stays ragged forever. *Science: a close flyby by another star may explain the sharp outer edge of the Kuiper belt.*
-3. **The god of order destroys the first worlds (Volume IV).** Zeus marches toward the Sun and the first generation of inner worlds falls into the fire. Only Kronos can turn him back. Two volumes later we learn why: it cleared the place where Earth would form. *Science: the Grand Tack hypothesis, and Batygin and Laughlin (2015).*
+3. **The war of the Giants (Volume IV).** Apep raises the Giants, the swollen first worlds near the fire, and they turn against the Sun's house. Zeus marches inward and breaks them, and they fall into the Sun. He goes so deep that he can barely return, and only Kronos, the Titan who opposed him, turns him back. Two volumes later we learn the Giants' fall cleared the place where Earth would form. *Science: the Grand Tack hypothesis, and Batygin and Laughlin (2015).*
+3b. **The Titan who turned (Volumes II to IV).** Kronos leads the Titans against Zeus's order in Volume II, then saves him in Volume IV. *Science: Saturn's pull is what reversed Jupiter's inward migration in the Grand Tack.*
+3c. **The forge in the deep (Volume III).** The Cyclopes are found in Jupiter's crushing depths and forge the thunderbolt. *Science: metallic hydrogen and the strongest planetary magnetic field in the Solar System.*
 4. **The exile of the Fifth Brother (Volume V).** Apep and Nyx turn the giants against each other. Ouranos is struck onto his side, Poseidon and Ouranos trade places, and Zeus casts his own brother out of the solar system to save the rest. *Science: the Nice model, a fifth giant planet, and Uranus's 98 degree tilt.*
 5. **Theia's choice (Volume VI).** Theia does not attack Gaia. She chooses to merge, and the Moon is born. Her remains still lie deep inside the Earth. *Science: the giant impact, and the 2023 finding that Theia's remnants may be the giant blobs deep in Earth's mantle.*
+5b. **Typhon chained (Volume VIII).** Apep's greatest monster attacks, and Zeus cannot destroy it without destroying his own sky, so he binds it in a storm on his own body. It is still there, the red eye, and it is shrinking. *Science: the Great Red Spot, watched since at least 1831, has been shrinking for over a century.*
 6. **The shield opens (Volume IX).** Zeus has guarded Gaia for billions of years. Sixty-six million years ago he lets one stone through, and the age of giant reptiles ends so that the small warm-blooded creatures can rise. *Science: Chicxulub, and Jupiter's double role in both deflecting and directing comets.*
 7. **Two crowns, one king (Volume X).** In Egypt, Helios is Ra, sailing every night against Apep, and the hidden king Amun is Zeus. Alexander rides into the desert at Siwa to hear it from the oracle. *History: Zeus-Ammon, Siwa, 331 BCE.*
 8. **The blow taken (Volume XII).** In 1994 a comet torn into fragments strikes Jupiter in front of the whole watching Earth: the shield, seen working for the first time. *History: Shoemaker-Levy 9.*
@@ -52,14 +62,14 @@ The book is a novel told across 13 volumes. Every major event really happened, o
 |---|---|---|
 | I | The Unnamed Source | Nyx and the cloud, the elder star, Apep freed, Zeus wakes, Helios, Thoth, the torn edge |
 | II | The Disk of Becoming | The ice gathered, the brothers wake, Kronos the rival |
-| III | The Throne Beyond the Frost | Zeus becomes a giant world, the gap, the two treasuries |
-| IV | The March Toward the Fire | The Grand Tack: the first worlds burned, Kronos turns him back |
+| III | The Throne Beyond the Frost | Zeus becomes a giant world, the Cyclopes and the thunderbolt, the gap, the two treasuries, the Hundred-Handed take their posts |
+| IV | The War of the Giants | Apep raises the Giants, Zeus marches inward and breaks them, Kronos turns him back |
 | V | The Exile of the Fifth Brother | The upheaval, Ouranos thrown on his side, the exile, Hades at the edge |
 | VI | The Forging of Gaia | Gaia and Theia, the collision, Selene, Hermes stripped bare |
 | VII | The Aegis | The bombardment, water delivered, Ares loses Mars, Aphrodite's Venus burns |
-| VIII | The Court of Moons | Io, Europa, Ganymede, Callisto, Kronos's Titan |
+| VIII | The Court of Moons | Io, Europa, Ganymede, Callisto, Kronos's Titan, Typhon chained as the red eye |
 | IX | The Storms of the Thunderer | Life rises, the great extinctions, the shield opens |
 | X | The Two Crowns | Egypt: Ra and Apep, Nut and Geb, Thoth and Ma'at, Amun, Siwa |
-| XI | The Acts of the Sky Father | Greece and the nations: Olympia, justice, the sky fathers of many peoples |
+| XI | The Acts of the Sky Father | Greece and the nations: Prometheus and fire, Atlas, Olympia, justice, the sky fathers of many peoples |
 | XII | The Watchers of the Sky | Galileo, Hera's eyes (Juno), Shoemaker-Levy 9, Hades cast out (2006) |
 | XIII | The Book of What Is to Come | Apophis 2029, the Sun's old age, the last light, Thoth's reveal |
